@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="900" viewBox="0 0 400 900" role="img" aria-labelledby="title desc">
   <title id="title">@leonw24/open-codex cumulative npm downloads</title>
-  <desc id="desc">Cumulative npm downloads sampled at weekly boundaries across 26 complete 7-day periods. Latest cumulative total: 13540 downloads.</desc>
+  <desc id="desc">Cumulative npm downloads sampled at weekly boundaries across 26 complete 7-day periods. Latest cumulative total: 13631 downloads.</desc>
   <defs>
     <linearGradient id="line" x1="0" x2="0" y1="1" y2="0">
       <stop offset="0%" stop-color="#22d3ee" />
@@ -23,39 +23,39 @@
     <line x1="32" y1="280.0" x2="368" y2="280.0" stroke="#243047" stroke-width="1" />
     <line x1="32" y1="130.0" x2="368" y2="130.0" stroke="#243047" stroke-width="1" />
     <line x1="32" y1="730.0" x2="368" y2="730.0" stroke="#3a4867" stroke-width="1.4" />
-    <path d="M 32.0 251.8 L 45.4 250.0 L 58.9 247.4 L 72.3 245.4 L 85.8 241.2 L 99.2 231.2 L 112.6 224.3 L 126.1 211.9 L 139.5 210.4 L 153.0 206.3 L 166.4 194.9 L 179.8 194.3 L 193.3 193.7 L 206.7 192.8 L 220.2 186.9 L 233.6 186.5 L 247.0 182.7 L 260.5 182.3 L 273.9 182.1 L 287.4 181.8 L 300.8 181.4 L 314.2 176.5 L 327.7 176.1 L 341.1 175.7 L 354.6 171.8 L 368.0 171.3 L 368.0 730.0 L 32.0 730.0 Z" fill="url(#fill)" />
-    <path d="M 32.0 251.8 L 45.4 250.0 L 58.9 247.4 L 72.3 245.4 L 85.8 241.2 L 99.2 231.2 L 112.6 224.3 L 126.1 211.9 L 139.5 210.4 L 153.0 206.3 L 166.4 194.9 L 179.8 194.3 L 193.3 193.7 L 206.7 192.8 L 220.2 186.9 L 233.6 186.5 L 247.0 182.7 L 260.5 182.3 L 273.9 182.1 L 287.4 181.8 L 300.8 181.4 L 314.2 176.5 L 327.7 176.1 L 341.1 175.7 L 354.6 171.8 L 368.0 171.3" fill="none" stroke="url(#line)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-    <circle cx="32.0" cy="251.8" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>11588 downloads</title></circle>
-    <circle cx="45.4" cy="250.0" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>11633 downloads</title></circle>
-    <circle cx="58.9" cy="247.4" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>11694 downloads</title></circle>
-    <circle cx="72.3" cy="245.4" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>11744 downloads</title></circle>
-    <circle cx="85.8" cy="241.2" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>11846 downloads</title></circle>
-    <circle cx="99.2" cy="231.2" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12088 downloads</title></circle>
-    <circle cx="112.6" cy="224.3" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12254 downloads</title></circle>
-    <circle cx="126.1" cy="211.9" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12556 downloads</title></circle>
-    <circle cx="139.5" cy="210.4" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12591 downloads</title></circle>
-    <circle cx="153.0" cy="206.3" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12691 downloads</title></circle>
-    <circle cx="166.4" cy="194.9" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12968 downloads</title></circle>
-    <circle cx="179.8" cy="194.3" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12981 downloads</title></circle>
-    <circle cx="193.3" cy="193.7" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12996 downloads</title></circle>
-    <circle cx="206.7" cy="192.8" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13018 downloads</title></circle>
-    <circle cx="220.2" cy="186.9" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13161 downloads</title></circle>
-    <circle cx="233.6" cy="186.5" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13170 downloads</title></circle>
-    <circle cx="247.0" cy="182.7" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13264 downloads</title></circle>
-    <circle cx="260.5" cy="182.3" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13272 downloads</title></circle>
-    <circle cx="273.9" cy="182.1" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13278 downloads</title></circle>
-    <circle cx="287.4" cy="181.8" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13285 downloads</title></circle>
-    <circle cx="300.8" cy="181.4" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13294 downloads</title></circle>
-    <circle cx="314.2" cy="176.5" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13412 downloads</title></circle>
-    <circle cx="327.7" cy="176.1" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13424 downloads</title></circle>
-    <circle cx="341.1" cy="175.7" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13432 downloads</title></circle>
-    <circle cx="354.6" cy="171.8" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13527 downloads</title></circle>
-    <circle cx="368.0" cy="171.3" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13540 downloads</title></circle>
-    <text x="32.0" y="766" font-size="24" fill="#8b9ab8" text-anchor="start">Jun 1</text>
-    <text x="206.72" y="766" font-size="24" fill="#8b9ab8" text-anchor="middle">Aug 31</text>
-    <text x="368.0" y="766" font-size="24" fill="#8b9ab8" text-anchor="end">Nov 23</text>
-    <text x="200.0" y="830" font-size="56" font-weight="800" fill="#f8fafc" text-anchor="middle">13.5k</text>
+    <path d="M 32.0 254.2 L 45.4 252.7 L 58.9 250.1 L 72.3 246.4 L 85.8 240.8 L 99.2 234.1 L 112.6 227.2 L 126.1 215.1 L 139.5 213.7 L 153.0 209.5 L 166.4 198.1 L 179.8 197.7 L 193.3 197.0 L 206.7 196.1 L 220.2 190.3 L 233.6 189.9 L 247.0 186.0 L 260.5 185.7 L 273.9 185.4 L 287.4 185.2 L 300.8 184.8 L 314.2 179.9 L 327.7 179.5 L 341.1 179.1 L 354.6 175.3 L 368.0 171.0 L 368.0 730.0 L 32.0 730.0 Z" fill="url(#fill)" />
+    <path d="M 32.0 254.2 L 45.4 252.7 L 58.9 250.1 L 72.3 246.4 L 85.8 240.8 L 99.2 234.1 L 112.6 227.2 L 126.1 215.1 L 139.5 213.7 L 153.0 209.5 L 166.4 198.1 L 179.8 197.7 L 193.3 197.0 L 206.7 196.1 L 220.2 190.3 L 233.6 189.9 L 247.0 186.0 L 260.5 185.7 L 273.9 185.4 L 287.4 185.2 L 300.8 184.8 L 314.2 179.9 L 327.7 179.5 L 341.1 179.1 L 354.6 175.3 L 368.0 171.0" fill="none" stroke="url(#line)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="32.0" cy="254.2" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>11603 downloads</title></circle>
+    <circle cx="45.4" cy="252.7" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>11638 downloads</title></circle>
+    <circle cx="58.9" cy="250.1" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>11702 downloads</title></circle>
+    <circle cx="72.3" cy="246.4" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>11793 downloads</title></circle>
+    <circle cx="85.8" cy="240.8" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>11929 downloads</title></circle>
+    <circle cx="99.2" cy="234.1" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12093 downloads</title></circle>
+    <circle cx="112.6" cy="227.2" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12260 downloads</title></circle>
+    <circle cx="126.1" cy="215.1" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12556 downloads</title></circle>
+    <circle cx="139.5" cy="213.7" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12591 downloads</title></circle>
+    <circle cx="153.0" cy="209.5" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12693 downloads</title></circle>
+    <circle cx="166.4" cy="198.1" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12970 downloads</title></circle>
+    <circle cx="179.8" cy="197.7" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12981 downloads</title></circle>
+    <circle cx="193.3" cy="197.0" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>12998 downloads</title></circle>
+    <circle cx="206.7" cy="196.1" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13018 downloads</title></circle>
+    <circle cx="220.2" cy="190.3" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13161 downloads</title></circle>
+    <circle cx="233.6" cy="189.9" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13170 downloads</title></circle>
+    <circle cx="247.0" cy="186.0" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13266 downloads</title></circle>
+    <circle cx="260.5" cy="185.7" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13272 downloads</title></circle>
+    <circle cx="273.9" cy="185.4" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13281 downloads</title></circle>
+    <circle cx="287.4" cy="185.2" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13285 downloads</title></circle>
+    <circle cx="300.8" cy="184.8" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13294 downloads</title></circle>
+    <circle cx="314.2" cy="179.9" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13415 downloads</title></circle>
+    <circle cx="327.7" cy="179.5" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13425 downloads</title></circle>
+    <circle cx="341.1" cy="179.1" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13433 downloads</title></circle>
+    <circle cx="354.6" cy="175.3" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13527 downloads</title></circle>
+    <circle cx="368.0" cy="171.0" r="8" fill="#8b5cf6" stroke="#dbe7ff" stroke-width="3"><title>13631 downloads</title></circle>
+    <text x="32.0" y="766" font-size="24" fill="#8b9ab8" text-anchor="start">Jun 2</text>
+    <text x="206.72" y="766" font-size="24" fill="#8b9ab8" text-anchor="middle">Sep 1</text>
+    <text x="368.0" y="766" font-size="24" fill="#8b9ab8" text-anchor="end">Nov 24</text>
+    <text x="200.0" y="830" font-size="56" font-weight="800" fill="#f8fafc" text-anchor="middle">13.6k</text>
     <text x="200.0" y="862" font-size="20" fill="#22d3ee" text-anchor="middle">+2.0k since 11.6k</text>
-    <text x="200.0" y="890" font-size="16" fill="#5d6b88" text-anchor="middle">through 2026-11-29</text>
+    <text x="200.0" y="890" font-size="16" fill="#5d6b88" text-anchor="middle">through 2026-11-30</text>
   </g>
 </svg>
